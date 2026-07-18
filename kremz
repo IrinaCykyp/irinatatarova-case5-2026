@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>АО Кимовский радиоэлектромеханический завод</title>
+    <style>
+        /* Основной шрифт, который компания использует в своих материалах */
+        .company-font {
+            font-family: 'Roboto', sans-serif;
+        }
+
+        /* Варианты для демонстрации */
+        .font-alt-1 {
+            font-family: 'Times New Roman', Times, serif;
+        }
+        .font-alt-2 {
+            font-family: 'Courier New', Courier, monospace;
+        }
+        .font-alt-3 {
+            font-family: 'Arial', Helvetica, sans-serif;
+        }
+        .font-alt-4 {
+            font-family: 'Verdana', Geneva, sans-serif;
+        }
+        .font-alt-5 {
+            font-family: 'Georgia', Times, serif;
+        }
+
+        /* Базовый стиль для тела страницы */
+        body {
+            margin: 20px;
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="company-font">
+        <h1>Наименование организации АО Кимовский радиоэлектромеханический завод</h1>
+        <p>
+            Юридический адрес: 301723, Тульская область, Кимовский район, г. Кимовск, ул. Коммунистическая, д. 3. 
+            Основной вид деятельности: производство радиолокационной, радионавигационной аппаратуры и радиоаппаратуры дистанционного управления. 
+            Среди дополнительных видов деятельности: производство котлов центрального отопления, обработка металлов и нанесение покрытий на металлы, производство прочих готовых металлических изделий и другие.
+        </p>
+    </div>
+</body>
+</html>
+``` [1](https://www.rusprofile.ru/id/5741995)[2](https://check.tochka.com/company/1127154000797/)
